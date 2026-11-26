@@ -9,7 +9,7 @@ pipeline {
         // Tomcat private IP (deploys)
         TOMCAT_URL        = 'http://172.31.6.10:8080'
         // Tomcat Elastic IP (browsing)
-        TOMCAT_PUBLIC_URL = 'http://13.39.88.130:8080'
+        TOMCAT_PUBLIC_URL = 'http://35.180.158.236:8080'
         // Tomcat application path
         CONTEXT_PATH      = '/devops-trends'
         // Folder that holds pom.xml ('.' = top level of the repository)
